@@ -38,6 +38,7 @@ const App: React.FC = () => {
       <Hero />
       <ProblemSection />
       <FeaturesGrid />
+      <ImpactSection />
       <TeamSection />
       <ImpactSection />
       <PartnersSection />

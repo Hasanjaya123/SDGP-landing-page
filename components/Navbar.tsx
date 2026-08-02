@@ -52,7 +52,7 @@ export const Navbar: React.FC = () => {
         {/* Logo */}
         <div className="flex items-center gap-2 group cursor-pointer" onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}>
           <img
-            src="/SDGP-landing-page/images/soliasartlogo.png"
+            src="/images/soliasartlogo.png"
             alt="SoliasArt"
             className="h-8 md:h-9 w-auto transition-all duration-300"
           />
