@@ -40,7 +40,6 @@ const App: React.FC = () => {
       <FeaturesGrid />
       <ImpactSection />
       <TeamSection />
-      <ImpactSection />
       <PartnersSection />
       <Footer />
       <AiChatWidget />
