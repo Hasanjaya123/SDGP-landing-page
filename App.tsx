@@ -38,8 +38,8 @@ const App: React.FC = () => {
       <Hero />
       <ProblemSection />
       <FeaturesGrid />
-      <TeamSection />
       <ImpactSection />
+      <TeamSection />
       <PartnersSection />
       <Footer />
       <AiChatWidget />
