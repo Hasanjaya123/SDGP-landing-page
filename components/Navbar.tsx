@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { Menu, X, Palette } from 'lucide-react';
 
+
 export const Navbar: React.FC = () => {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
@@ -17,6 +18,7 @@ export const Navbar: React.FC = () => {
     { name: 'The Why', href: '#problem' },
     { name: 'Features', href: '#features' },
     { name: 'Team', href: '#team' },
+    { name: 'Impact', href: '#impact' },
     { name: 'Partners', href: '#partners' },
   ];
 
@@ -44,12 +46,11 @@ export const Navbar: React.FC = () => {
   return (
     <nav className="fixed top-0 left-0 w-full z-50 p-3 md:p-4 pointer-events-none transition-all duration-300">
       <div
-        className={`mx-auto max-w-4xl rounded-full px-5 py-2 md:px-6 md:py-2.5 flex justify-between items-center transition-all duration-300 pointer-events-auto ${
-          isScrolled ? 'liquid-glass-navbar-scrolled' : 'liquid-glass-navbar'
-        }`}
+        className={`mx-auto max-w-4xl rounded-full px-5 py-2 md:px-6 md:py-2.5 flex justify-between items-center transition-all duration-300 pointer-events-auto ${isScrolled ? 'liquid-glass-navbar-scrolled' : 'liquid-glass-navbar'
+          }`}
       >
         {/* Logo */}
-        <div className="flex items-center gap-2 group cursor-pointer">
+        <div className="flex items-center gap-2 group cursor-pointer" onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}>
           <img
             src="/SDGP-landing-page/images/soliasartlogo.png"
             alt="SoliasArt"
