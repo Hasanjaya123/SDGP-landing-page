@@ -31,7 +31,7 @@ export const PartnersSection: React.FC = () => {
       <div className="container mx-auto px-6 relative z-10">
         <div className="text-center mb-16">
           <span className="text-brand-orange font-bold tracking-widest text-xs uppercase mb-2 block">The Ecosystem</span>
-          <h2 className="text-3xl md:text-4xl font-serif font-bold text-brand-dark">Strategic Partnerships</h2>
+          <h2 className="text-3xl md:text-4xl font-sans font-bold text-brand-dark">Strategic Partnerships</h2>
         </div>
 
         <div className="flex justify-center gap-6">
@@ -56,7 +56,7 @@ export const PartnersSection: React.FC = () => {
         <div className="mt-20 bg-white rounded-3xl p-12 relative overflow-hidden shadow-xl border border-black">
           <div className="relative z-10">
             <div className="text-center mb-12">
-              <h2 className="text-3xl md:text-4xl font-serif font-bold text-brand-orange mb-4">Connect with Us</h2>
+              <h2 className="text-3xl md:text-4xl font-sans font-bold text-brand-orange mb-4">Connect with Us</h2>
               <p className="text-gray-500 max-w-xl mx-auto text-base md:text-lg">
                 Have questions, ideas, or interested in partnering with us? Reach out and our team will get back to you shortly.
               </p>

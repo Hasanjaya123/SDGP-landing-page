@@ -85,6 +85,67 @@
       border: 1px solid rgba(255, 255, 255, 0.4);
     }
 
+    /* Apple Liquid Glass Navbar Styling (Entire Navbar Container) */
+    .liquid-glass-navbar {
+      background: linear-gradient(135deg,
+          rgba(255, 255, 255, 0.4) 0%,
+          rgba(255, 255, 255, 0.15) 40%,
+          rgba(255, 255, 255, 0.28) 100%);
+      backdrop-filter: blur(28px) saturate(200%);
+      -webkit-backdrop-filter: blur(28px) saturate(200%);
+      border: 1px solid rgba(255, 255, 255, 0.55);
+      box-shadow:
+        inset 0 1.5px 1px 0 rgba(255, 255, 255, 0.85),
+        inset 0 -1.5px 2px 0 rgba(0, 0, 0, 0.03),
+        0 20px 40px -15px rgba(0, 0, 0, 0.08),
+        0 4px 12px 0 rgba(0, 0, 0, 0.03);
+      position: relative;
+    }
+
+    .liquid-glass-navbar::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 45%;
+      background: linear-gradient(180deg,
+          rgba(255, 255, 255, 0.35) 0%,
+          rgba(255, 255, 255, 0) 100%);
+      pointer-events: none;
+      border-radius: 9999px 9999px 0 0;
+    }
+
+    .liquid-glass-navbar-scrolled {
+      background: linear-gradient(135deg,
+          rgba(255, 255, 255, 0.6) 0%,
+          rgba(255, 255, 255, 0.3) 40%,
+          rgba(255, 255, 255, 0.48) 100%);
+      backdrop-filter: blur(32px) saturate(210%);
+      -webkit-backdrop-filter: blur(32px) saturate(210%);
+      border: 1px solid rgba(255, 255, 255, 0.7);
+      box-shadow:
+        inset 0 1.5px 1px 0 rgba(255, 255, 255, 0.95),
+        inset 0 -1px 2px 0 rgba(0, 0, 0, 0.04),
+        0 20px 45px -10px rgba(0, 0, 0, 0.12),
+        0 0 0 1px rgba(255, 107, 53, 0.12);
+      position: relative;
+    }
+
+    .liquid-glass-navbar-scrolled::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 45%;
+      background: linear-gradient(180deg,
+          rgba(255, 255, 255, 0.45) 0%,
+          rgba(255, 255, 255, 0) 100%);
+      pointer-events: none;
+      border-radius: 9999px 9999px 0 0;
+    }
+
     .text-gradient {
       background-clip: text;
       -webkit-background-clip: text;

@@ -7,6 +7,7 @@ import { TeamSection } from './components/TeamSection';
 import { PartnersSection } from './components/PartnersSection';
 import { Footer } from './components/Footer';
 import { AiChatWidget } from './components/AiChatWidget';
+import { CustomCursor } from './components/CustomCursor';
 
 const App: React.FC = () => {
   const [scrollProgress, setScrollProgress] = useState(0);
@@ -24,6 +25,7 @@ const App: React.FC = () => {
 
   return (
     <main className="min-h-screen flex flex-col font-sans text-art-900 selection:bg-art-200 selection:text-art-900">
+      <CustomCursor />
       {/* Page Scroll Progress Bar */}
       <div className="fixed top-0 left-0 w-full h-1 bg-transparent z-[9999] pointer-events-none">
         <div 

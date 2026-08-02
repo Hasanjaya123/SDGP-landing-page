@@ -1,6 +1,7 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { ChevronLeft, ChevronRight } from 'lucide-react';
 import { TeamMember } from '../types';
+import { ScrollReveal } from './ScrollReveal';
 
 interface TeamMemberWithTag extends TeamMember {
   tag?: string;
@@ -152,17 +153,17 @@ export const TeamSection: React.FC = () => {
   return (
     <section id="team" className="py-24 bg-gradient-to-b from-[#F8FAFC] to-[#F1F5F9] relative overflow-hidden w-full">
       {/* Title */}
-      <div className="text-center max-w-3xl mx-auto mb-12 px-6">
-        <h2 className="text-4xl md:text-5xl font-serif font-bold text-brand-orange mb-4">
-          Meet Our Team
+      <ScrollReveal direction="up" className="text-center max-w-3xl mx-auto mb-12 px-6">
+        <h2 className="text-4xl md:text-5xl font-sans font-bold text-brand-orange mb-4">
+          <span className="text-[#0B3C67]">Meet Our</span> Team
         </h2>
         <p className="text-slate-500 max-w-xl mx-auto text-base font-medium">
           The people driving SoliasART forward with product, design, and impact operations.
         </p>
-      </div>
+      </ScrollReveal>
 
       {/* Slider Container */}
-      <div className="relative w-full max-w-[1080px] mx-auto px-4 sm:px-8 lg:px-12 mt-8">
+      <ScrollReveal delay={0.2} direction="up" className="relative w-full max-w-[1080px] mx-auto px-4 sm:px-8 lg:px-12 mt-8">
         {/* Navigation Buttons */}
         <button
           onClick={prevSlide}
@@ -251,7 +252,7 @@ export const TeamSection: React.FC = () => {
             />
           ))}
         </div>
-      </div>
+      </ScrollReveal>
     </section>
   );
 };

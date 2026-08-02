@@ -33,81 +33,61 @@ export const Hero: React.FC = () => {
   const isDirectFile = VIDEO_LINK.match(/\.(mp4|webm|ogg)$/);
 
   return (
-    <section id="mission" className="relative min-h-screen flex items-center pt-20 overflow-hidden bg-white w-full">
+    <section id="hero" className="relative min-h-[90vh] flex items-center pt-20 pb-10 overflow-hidden bg-white w-full">
+      <div className="max-w-7xl mx-auto px-6 lg:px-12 grid lg:grid-cols-2 gap-10 items-center relative z-10 h-full">
 
-      {/* 1. BACKGROUND VIDEO LAYER */}
-      <div className="absolute inset-0 w-full h-full z-0">
-        {videoId ? (
-          <div className="absolute inset-0 w-full h-full pointer-events-none">
-            <iframe
-              className="w-full h-full object-cover scale-150 md:scale-100"
-              src={`${VIDEO_LINK}`}
-              title="Background Video"
-              allow="autoplay; encrypted-media"
-              style={{ border: 'none' }}
-            />
-          </div>
-        ) : isDirectFile ? (
-          <video autoPlay loop muted playsInline className="absolute w-full h-full object-cover">
-            <source src={VIDEO_LINK} type="video/mp4" />
-          </video>
-        ) : null}
-      </div>
+        {/* Left Column: Text Content */}
+        <div className="space-y-6 max-w-2xl pt-10 lg:pt-0 mx-auto lg:mx-0">
 
-      {/* 2. GRADIENT OVERLAY - Kept subtle for text readability */}
-      <div className="absolute inset-0 z-2 bg-gradient-to-r from-white/95 via-white/60 to-transparent pointer-events-none" />
-
-      {/* 3. CONTENT LAYER */}
-      <div className="container mx-auto px-6 grid lg:grid-cols-2 gap-12 items-center relative z-10 h-full">
-
-        {/* Left Column: Text Content (Unchanged) */}
-        <div className="space-y-8 max-w-2xl pt-10 lg:pt-0">
-
-          <h1 className="text-5xl md:text-7xl font-serif font-bold text-brand-dark leading-[1.1]">
+          {/* Title */}
+          <h1 className="text-5xl md:text-6xl lg:text-[5rem] font-sans font-bold text-[#D9A84A] leading-[1.12] tracking-tight">
             Discover the <br />
-            <span className="italic pr-2 font-serif text-[#D9A84A]">Soul</span>
-            of Sri Lankan <br /> Art.
+            Soul of <span className="text-[#0B3C67]">Sri <br /> Lankan Art</span>
           </h1>
 
-          <p className="text-lg text-gray-700 font-medium leading-relaxed max-w-lg">
+          {/* Subtitle */}
+          <p className="text-base md:text-lg text-[#747672] font-medium leading-relaxed max-w-md mt-6">
             We blend advanced AI recommendation engines with immersive Augmented Reality to connect global collectors with Sri Lanka's finest creative talents.
           </p>
 
-          <div className="flex flex-wrap gap-4">
+          {/* Buttons */}
+          <div className="flex flex-wrap gap-4 mt-6">
             <a
               href="https://www.soliasart.com/signup"
-              className="group bg-[#E5B842] text-white px-8 py-4 rounded-full font-bold inline-flex items-center gap-2 hover:bg-[#D4A733] transition-all duration-300 no-underline shadow-lg transform hover:scale-105"
+              className="bg-[#E5B842] text-black px-9 py-4 rounded-[18px] font-bold text-lg inline-flex items-center gap-2 hover:bg-[#D4A733] transition-all shadow-sm no-underline"
             >
-              Sign Up Now <ArrowRight size={18} className="transition-transform duration-300 group-hover:translate-x-1.5" />
+              Sign Up Now
             </a>
             <a
               href="https://www.youtube.com/watch?v=Ona1gC2ccwU"
-              className="inline-flex items-center gap-2 bg-white/80 backdrop-blur-sm px-8 py-4 rounded-full font-bold hover:bg-white transition-colors shadow-sm hover:text-[#D9A84A] no-underline"
+              className="inline-flex items-center gap-2 text-black px-7 py-4 rounded-[18px] font-bold text-lg hover:bg-[#D9A84A]/10 transition-colors no-underline"
             >
               <Play size={18} fill="currentColor" /> Watch Demo
             </a>
           </div>
 
-          <div className="pt-8 flex items-center gap-12 border-t border-gray-200/50 mt-8">
-            <div>
-              <p className="text-3xl font-bold font-serif">50+</p>
-              <p className="text-sm font-semibold text-gray-600">Verified Artists</p>
+          {/* Stats */}
+          <div className="pt-10 flex flex-wrap items-center gap-6 lg:gap-10 mt-6">
+            <div className="flex flex-col border-l-2 border-[#D9A84A] pl-4">
+              <p className="text-3xl lg:text-5xl font-bold font-sans text-[#0B3C67] tracking-tight">50+</p>
+              <p className="text-xs lg:text-sm font-bold text-[#3B3A5A] mt-2 tracking-wide uppercase">Verified Artists</p>
             </div>
-            <div className="w-px h-12 bg-gray-300"></div>
-            <div>
-              <p className="text-3xl font-bold font-serif">100 +</p>
-              <p className="text-sm font-semibold text-gray-600">Arts</p>
+            <div className="flex flex-col border-l-2 border-[#D9A84A] pl-4">
+              <p className="text-3xl lg:text-5xl font-bold font-sans text-[#0B3C67] tracking-tight">100+</p>
+              <p className="text-xs lg:text-sm font-bold text-[#3B3A5A] mt-2 tracking-wide uppercase">Artworks</p>
+            </div>
+            <div className="flex flex-col border-l-2 border-[#D9A84A] pl-4">
+              <p className="text-3xl lg:text-5xl font-bold font-sans text-[#0B3C67] tracking-tight">1000+</p>
+              <p className="text-xs lg:text-sm font-bold text-[#3B3A5A] mt-2 tracking-wide uppercase">Customers</p>
             </div>
           </div>
         </div>
 
         {/* --- RIGHT COLUMN: MARQUEE --- */}
-        <div className="relative h-[700px] hidden lg:flex items-center justify-center w-full">
-
-          <div className="transform scale-90 w-full">
+        <div className="relative h-[800px] hidden lg:flex items-center justify-center w-full">
+          <div className="transform scale-100 lg:scale-[1.15] w-full ml-4">
             <ThreeDMarquee images={heroMarqueeImages} />
           </div>
-
         </div>
 
       </div>

@@ -51,7 +51,7 @@ export const AiChatWidget: React.FC = () => {
       {isOpen && (
         <div className="mb-4 w-[90vw] md:w-96 h-[500px] bg-white rounded-2xl shadow-2xl border border-gray-200 flex flex-col overflow-hidden animate-fade-in-up ring-1 ring-black/5">
           {/* Header */}
-          <div className="bg-black p-4 flex justify-between items-center text-white relative overflow-hidden">
+          <div className="bg-[#0B3C67] p-4 flex justify-between items-center text-white relative overflow-hidden">
             <div className="flex items-center gap-2 relative z-10">
               <Sparkles size={18} className="text-brand-gold animate-pulse" />
               <div>
@@ -74,7 +74,7 @@ export const AiChatWidget: React.FC = () => {
                 <div 
                   className={`max-w-[85%] p-3 rounded-2xl text-sm leading-relaxed shadow-sm ${
                     msg.role === 'user' 
-                      ? 'bg-black text-white rounded-br-none' 
+                      ? 'bg-[#0B3C67] text-white rounded-br-none' 
                       : 'bg-white border border-gray-200 text-gray-800 rounded-bl-none'
                   }`}
                 >
@@ -124,7 +124,7 @@ export const AiChatWidget: React.FC = () => {
       {/* Toggle Button */}
       <button 
         onClick={() => setIsOpen(!isOpen)}
-        className="bg-black hover:bg-gray-900 text-white p-4 rounded-full shadow-xl transition-all hover:scale-110 flex items-center gap-2 group ring-2 ring-white"
+        className="bg-[#0B3C67] hover:bg-[#072a49] text-white p-4 rounded-full shadow-xl transition-all hover:scale-110 flex items-center gap-2 group ring-2 ring-white"
       >
         {!isOpen ? (
           <>
