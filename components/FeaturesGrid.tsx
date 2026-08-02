@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { Smartphone, Eye, Box, Gavel, Tag, LayoutDashboard, PenTool, Users, MapPin, Play } from 'lucide-react';
 import { Feature } from '../types';
 import { ScrollReveal } from './ScrollReveal';
+import mapImage from '../public/images/orange_world_map.png';
 
 const features: Feature[] = [
   {
@@ -70,7 +71,7 @@ export const FeaturesGrid: React.FC = () => {
   const [isPlaying, setIsPlaying] = useState(false);
 
   return (
-    <section id="features" className="py-24 bg-white relative overflow-hidden">
+    <section id="features" className="pt-24 pb-0 bg-white relative overflow-hidden">
       <div className="absolute top-0 right-0 w-1/3 h-full bg-brand-cream skew-x-12 -z-10 opacity-50"></div>
 
       <div className="container mx-auto px-6">
@@ -171,8 +172,8 @@ export const FeaturesGrid: React.FC = () => {
         </div>
 
         {/* Trusted By Map Section */}
-        <ScrollReveal delay={0.2} direction="up" className="mt-32 pt-20 border-t border-orange-100/50 flex flex-col items-center">
-          <div className="text-center mb-16">
+        <ScrollReveal delay={0.2} direction="up" className="mt-8 pt-4 border-t border-orange-100/50 flex flex-col items-center">
+          <div className="text-center mb-0">
             <h2 className="text-3xl md:text-5xl font-sans font-bold text-brand-orange mb-4 tracking-tight">
               <span className="text-[#0B3C67]">Trusted by artists</span> worldwide
             </h2>
@@ -181,48 +182,89 @@ export const FeaturesGrid: React.FC = () => {
             </p>
           </div>
 
-          <div className="w-full max-w-7xl mx-auto relative overflow-hidden group px-4 py-8">
+          <div className="w-full max-w-5xl mx-auto relative overflow-hidden group px-4 py-0">
             {/* Subtle overlay gradients to blend the image perfectly into the white background */}
             <div className="absolute inset-0 bg-gradient-to-r from-white via-transparent to-white pointer-events-none z-10 opacity-80"></div>
             <div className="absolute inset-0 bg-gradient-to-t from-white via-transparent to-white pointer-events-none z-10 opacity-80"></div>
             <div className="absolute top-0 inset-x-0 bg-gradient-to-b from-white via-transparent to-transparent pointer-events-none z-10 h-1/3 opacity-90"></div>
 
             <div className="w-full flex justify-center" style={{ perspective: "1200px" }}>
-              <div className="relative w-full transition-transform duration-1000 ease-out group-hover:scale-[1.05]" style={{ transform: "rotateX(30deg) scale(1.2)", transformStyle: "preserve-3d" }}>
+              <div className="relative w-full -mt-[18%] -mb-[15%] transition-transform duration-1000 ease-out group-hover:scale-[1.02]" style={{ transform: "rotateX(20deg) scale(1)", transformStyle: "preserve-3d" }}>
                 <img
-                  src="/images/orange_world_map.png"
+                  src={mapImage}
                   alt="World map showing artist locations"
                   className="w-full h-auto object-contain opacity-90 mix-blend-multiply drop-shadow-md"
                 />
                 
                 {/* Pins */}
                 {/* Sri Lanka (Highlighted) */}
-                <div className="absolute top-[62%] left-[69.5%] text-brand-orange drop-shadow-xl z-20" title="Sri Lanka">
-                  <div className="animate-bounce relative">
-                    <MapPin size={36} fill="currentColor" stroke="white" strokeWidth={2} className="-ml-[18px] -mt-[36px] relative z-10" />
-                    <div className="w-5 h-5 bg-brand-orange rounded-full absolute -ml-[10px] -mt-[10px] animate-ping opacity-75"></div>
+                <ScrollReveal direction="down" delay={0.4} className="absolute top-[55%] left-[69.5%] z-20">
+                  <div className="text-brand-orange drop-shadow-xl" title="Sri Lanka">
+                    <div className="animate-bounce relative">
+                      <MapPin size={36} fill="currentColor" stroke="white" strokeWidth={2} className="-ml-[18px] -mt-[36px] relative z-10" />
+                      <div className="w-5 h-5 bg-brand-orange rounded-full absolute -ml-[10px] -mt-[10px] animate-ping opacity-75"></div>
+                    </div>
                   </div>
-                </div>
+                </ScrollReveal>
                 
                 {/* Other Locations */}
-                <div className="absolute top-[38%] left-[28%] text-[#0B3C67] drop-shadow-lg z-20 transition-transform hover:-translate-y-2 hover:text-brand-orange cursor-pointer" title="New York">
-                  <MapPin size={28} fill="currentColor" stroke="white" strokeWidth={1.5} className="-ml-[14px] -mt-[28px]" />
-                </div>
-                <div className="absolute top-[30%] left-[48%] text-[#0B3C67] drop-shadow-lg z-20 transition-transform hover:-translate-y-2 hover:text-brand-orange cursor-pointer" title="London">
-                  <MapPin size={30} fill="currentColor" stroke="white" strokeWidth={1.5} className="-ml-[15px] -mt-[30px]" />
-                </div>
-                <div className="absolute top-[38%] left-[83%] text-[#0B3C67] drop-shadow-lg z-20 transition-transform hover:-translate-y-2 hover:text-brand-orange cursor-pointer" title="Tokyo">
-                  <MapPin size={26} fill="currentColor" stroke="white" strokeWidth={1.5} className="-ml-[13px] -mt-[26px]" />
-                </div>
-                <div className="absolute top-[75%] left-[86%] text-[#0B3C67] drop-shadow-lg z-20 transition-transform hover:-translate-y-2 hover:text-brand-orange cursor-pointer" title="Sydney">
-                  <MapPin size={28} fill="currentColor" stroke="white" strokeWidth={1.5} className="-ml-[14px] -mt-[28px]" />
-                </div>
-                <div className="absolute top-[65%] left-[33%] text-[#0B3C67] drop-shadow-lg z-20 transition-transform hover:-translate-y-2 hover:text-brand-orange cursor-pointer" title="Brazil">
-                  <MapPin size={26} fill="currentColor" stroke="white" strokeWidth={1.5} className="-ml-[13px] -mt-[26px]" />
-                </div>
-                <div className="absolute top-[70%] left-[54%] text-[#0B3C67] drop-shadow-lg z-20 transition-transform hover:-translate-y-2 hover:text-brand-orange cursor-pointer" title="South Africa">
-                  <MapPin size={26} fill="currentColor" stroke="white" strokeWidth={1.5} className="-ml-[13px] -mt-[26px]" />
-                </div>
+                <ScrollReveal direction="down" delay={0.5} className="absolute top-[43%] left-[28%] z-20">
+                  <div className="text-[#0B3C67] drop-shadow-lg transition-transform hover:-translate-y-2 hover:text-brand-orange cursor-pointer" title="New York">
+                    <MapPin size={28} fill="currentColor" stroke="white" strokeWidth={1.5} className="-ml-[14px] -mt-[28px]" />
+                  </div>
+                </ScrollReveal>
+                <ScrollReveal direction="down" delay={0.6} className="absolute top-[38%] left-[48%] z-20">
+                  <div className="text-[#0B3C67] drop-shadow-lg transition-transform hover:-translate-y-2 hover:text-brand-orange cursor-pointer" title="London">
+                    <MapPin size={30} fill="currentColor" stroke="white" strokeWidth={1.5} className="-ml-[15px] -mt-[30px]" />
+                  </div>
+                </ScrollReveal>
+                <ScrollReveal direction="down" delay={0.7} className="absolute top-[45%] left-[83%] z-20">
+                  <div className="text-[#0B3C67] drop-shadow-lg transition-transform hover:-translate-y-2 hover:text-brand-orange cursor-pointer" title="Tokyo">
+                    <MapPin size={26} fill="currentColor" stroke="white" strokeWidth={1.5} className="-ml-[13px] -mt-[26px]" />
+                  </div>
+                </ScrollReveal>
+                <ScrollReveal direction="down" delay={0.8} className="absolute top-[66%] left-[86%] z-20">
+                  <div className="text-[#0B3C67] drop-shadow-lg transition-transform hover:-translate-y-2 hover:text-brand-orange cursor-pointer" title="Sydney">
+                    <MapPin size={28} fill="currentColor" stroke="white" strokeWidth={1.5} className="-ml-[14px] -mt-[28px]" />
+                  </div>
+                </ScrollReveal>
+                <ScrollReveal direction="down" delay={0.9} className="absolute top-[60%] left-[34%] z-20">
+                  <div className="text-[#0B3C67] drop-shadow-lg transition-transform hover:-translate-y-2 hover:text-brand-orange cursor-pointer" title="Brazil">
+                    <MapPin size={26} fill="currentColor" stroke="white" strokeWidth={1.5} className="-ml-[13px] -mt-[26px]" />
+                  </div>
+                </ScrollReveal>
+                <ScrollReveal direction="down" delay={1.0} className="absolute top-[64%] left-[54%] z-20">
+                  <div className="text-[#0B3C67] drop-shadow-lg transition-transform hover:-translate-y-2 hover:text-brand-orange cursor-pointer" title="South Africa">
+                    <MapPin size={26} fill="currentColor" stroke="white" strokeWidth={1.5} className="-ml-[13px] -mt-[26px]" />
+                  </div>
+                </ScrollReveal>
+                
+                {/* New Locations */}
+                <ScrollReveal direction="down" delay={1.1} className="absolute top-[40%] left-[49%] z-20">
+                  <div className="text-[#0B3C67] drop-shadow-lg transition-transform hover:-translate-y-2 hover:text-brand-orange cursor-pointer" title="Paris">
+                    <MapPin size={24} fill="currentColor" stroke="white" strokeWidth={1.5} className="-ml-[12px] -mt-[24px]" />
+                  </div>
+                </ScrollReveal>
+                <ScrollReveal direction="down" delay={1.2} className="absolute top-[46%] left-[18%] z-20">
+                  <div className="text-[#0B3C67] drop-shadow-lg transition-transform hover:-translate-y-2 hover:text-brand-orange cursor-pointer" title="Los Angeles">
+                    <MapPin size={26} fill="currentColor" stroke="white" strokeWidth={1.5} className="-ml-[13px] -mt-[26px]" />
+                  </div>
+                </ScrollReveal>
+                <ScrollReveal direction="down" delay={1.3} className="absolute top-[49%] left-[63%] z-20">
+                  <div className="text-[#0B3C67] drop-shadow-lg transition-transform hover:-translate-y-2 hover:text-brand-orange cursor-pointer" title="Dubai">
+                    <MapPin size={26} fill="currentColor" stroke="white" strokeWidth={1.5} className="-ml-[13px] -mt-[26px]" />
+                  </div>
+                </ScrollReveal>
+                <ScrollReveal direction="down" delay={1.4} className="absolute top-[50%] left-[68%] z-20">
+                  <div className="text-[#0B3C67] drop-shadow-lg transition-transform hover:-translate-y-2 hover:text-brand-orange cursor-pointer" title="Mumbai">
+                    <MapPin size={24} fill="currentColor" stroke="white" strokeWidth={1.5} className="-ml-[12px] -mt-[24px]" />
+                  </div>
+                </ScrollReveal>
+                <ScrollReveal direction="down" delay={1.5} className="absolute top-[56%] left-[76%] z-20">
+                  <div className="text-[#0B3C67] drop-shadow-lg transition-transform hover:-translate-y-2 hover:text-brand-orange cursor-pointer" title="Singapore">
+                    <MapPin size={24} fill="currentColor" stroke="white" strokeWidth={1.5} className="-ml-[12px] -mt-[24px]" />
+                  </div>
+                </ScrollReveal>
               </div>
             </div>
           </div>

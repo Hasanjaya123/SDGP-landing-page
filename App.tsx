@@ -4,6 +4,7 @@ import { Hero } from './components/Hero';
 import { ProblemSection } from './components/ProblemSection';
 import { FeaturesGrid } from './components/FeaturesGrid';
 import { TeamSection } from './components/TeamSection';
+import { ImpactSection } from './components/ImpactSection';
 import { PartnersSection } from './components/PartnersSection';
 import { Footer } from './components/Footer';
 import { AiChatWidget } from './components/AiChatWidget';
@@ -38,6 +39,7 @@ const App: React.FC = () => {
       <ProblemSection />
       <FeaturesGrid />
       <TeamSection />
+      <ImpactSection />
       <PartnersSection />
       <Footer />
       <AiChatWidget />

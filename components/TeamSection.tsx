@@ -151,7 +151,7 @@ export const TeamSection: React.FC = () => {
   const activeOriginalIndex = (currentIndex - 2 + team.length) % team.length;
 
   return (
-    <section id="team" className="py-24 bg-gradient-to-b from-[#F8FAFC] to-[#F1F5F9] relative overflow-hidden w-full">
+    <section id="team" className="pt-12 pb-24 bg-gradient-to-b from-[#F8FAFC] to-[#F1F5F9] relative overflow-hidden w-full">
       {/* Title */}
       <ScrollReveal direction="up" className="text-center max-w-3xl mx-auto mb-12 px-6">
         <h2 className="text-4xl md:text-5xl font-sans font-bold text-brand-orange mb-4">
