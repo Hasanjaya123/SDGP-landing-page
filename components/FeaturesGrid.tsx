@@ -127,7 +127,7 @@ export const FeaturesGrid: React.FC = () => {
                   <>
                     {/* YouTube Video Cover Thumbnail */}
                     <img
-                      src="https://img.youtube.com/vi/HA3RgGR-9XQ/hqdefault.jpg"
+                      src="https://img.youtube.com/vi/TlRC-HmwnR4/hqdefault.jpg"
                       alt="AR Try-On Preview"
                       className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                     />
@@ -156,7 +156,7 @@ export const FeaturesGrid: React.FC = () => {
                   /* YouTube Iframe */
                   <iframe
                     className="w-full h-full object-cover"
-                    src="https://www.youtube.com/embed/HA3RgGR-9XQ?autoplay=1&controls=1&rel=0&modestbranding=1"
+                    src="https://www.youtube.com/embed/TlRC-HmwnR4?autoplay=1&controls=1&rel=0&modestbranding=1"
                     title="AR Try-On Youtube Demonstration Video"
                     allow="autoplay; encrypted-media; gyroscope; picture-in-picture"
                     allowFullScreen
