@@ -127,7 +127,7 @@ export const FeaturesGrid: React.FC = () => {
                   <>
                     {/* YouTube Video Cover Thumbnail */}
                     <img
-                      src="https://img.youtube.com/vi/HA3RgGR-9XQ/hqdefault.jpg"
+                      src="https://img.youtube.com/vi/TlRC-HmwnR4/hqdefault.jpg"
                       alt="AR Try-On Preview"
                       className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                     />
@@ -156,7 +156,7 @@ export const FeaturesGrid: React.FC = () => {
                   /* YouTube Iframe */
                   <iframe
                     className="w-full h-full object-cover"
-                    src="https://www.youtube.com/embed/HA3RgGR-9XQ?autoplay=1&controls=1&rel=0&modestbranding=1"
+                    src="https://www.youtube.com/embed/TlRC-HmwnR4?autoplay=1&controls=1&rel=0&modestbranding=1"
                     title="AR Try-On Youtube Demonstration Video"
                     allow="autoplay; encrypted-media; gyroscope; picture-in-picture"
                     allowFullScreen
@@ -195,7 +195,7 @@ export const FeaturesGrid: React.FC = () => {
                   alt="World map showing artist locations"
                   className="w-full h-auto object-contain opacity-90 mix-blend-multiply drop-shadow-md"
                 />
-                
+
                 {/* Pins */}
                 {/* Sri Lanka (Highlighted) */}
                 <ScrollReveal direction="down" delay={0.4} className="absolute top-[55%] left-[69.5%] z-20">
@@ -206,7 +206,7 @@ export const FeaturesGrid: React.FC = () => {
                     </div>
                   </div>
                 </ScrollReveal>
-                
+
                 {/* Other Locations */}
                 <ScrollReveal direction="down" delay={0.5} className="absolute top-[43%] left-[28%] z-20">
                   <div className="text-[#0B3C67] drop-shadow-lg transition-transform hover:-translate-y-2 hover:text-brand-orange cursor-pointer" title="New York">
@@ -238,7 +238,7 @@ export const FeaturesGrid: React.FC = () => {
                     <MapPin size={26} fill="currentColor" stroke="white" strokeWidth={1.5} className="-ml-[13px] -mt-[26px]" />
                   </div>
                 </ScrollReveal>
-                
+
                 {/* New Locations */}
                 <ScrollReveal direction="down" delay={1.1} className="absolute top-[40%] left-[49%] z-20">
                   <div className="text-[#0B3C67] drop-shadow-lg transition-transform hover:-translate-y-2 hover:text-brand-orange cursor-pointer" title="Paris">
